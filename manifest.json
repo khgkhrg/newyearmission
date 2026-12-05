@@ -1,0 +1,13 @@
+{
+  "name": "NEW YEAR MISSION 2027",
+  "short_name": "Mission 2027",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d1f",
+  "theme_color": "#0b0d1f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

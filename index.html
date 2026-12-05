@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#070816">
+<title>NEW YEAR MISSION 2027</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora"></div>
+<canvas id="snow"></canvas>
+<canvas id="fireworks"></canvas>
+
+<main>
+  <!-- START -->
+  <section id="tab-start" class="screen active">
+    <header>
+      <p class="kicker">🎅 Frohen Nikolaus 🎅</p>
+      <h1>NEW YEAR<br>MISSION <span>2027</span></h1>
+      <div class="line"></div>
+    </header>
+
+    <div class="big shop">
+      <p class="label">🛍️ EINKAUFSTOUR</p>
+      <div class="days" id="shop-days">--</div>
+      <p class="unit" id="shop-unit">Tage</p>
+      <div class="hms" id="shop-hms"></div>
+      <p class="date">28. Dezember</p>
+    </div>
+
+    <div class="big nye">
+      <p class="label">🎆 SILVESTER</p>
+      <div class="days" id="nye-days">--</div>
+      <p class="unit" id="nye-unit">Tage</p>
+      <div class="hms" id="nye-hms"></div>
+      <p class="date">31. Dezember · Mitternacht</p>
+    </div>
+
+    <button class="gold" id="boom">🎆 Feuerwerk zünden</button>
+    <button class="ghost" data-go="play">🚀 Mini-Spiel: Vorgarten-Raketen</button>
+  </section>
+
+  <!-- SPIEL -->
+  <section id="tab-play" class="screen">
+    <div class="gamewrap">
+      <canvas id="game"></canvas>
+      <div id="overlay">
+        <h2>🚀 VORGARTEN<br>RAKETEN</h2>
+        <p>Tippe auf den Bildschirm – Raketen fliegen dorthin und explodieren. Triff die Leute im Vorgarten (10 Punkte) – die flinke Katze 🐈 gibt 50 Punkte!</p>
+        <p class="best">Rekord: <b id="best">0</b></p>
+        <button class="gold" id="start-game">Los geht's!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TÜRCHEN -->
+  <section id="tab-doors" class="screen">
+    <header class="slim"><h2>🏆 Tägliche Überraschungen</h2><p class="small">Jeden Tag öffnet sich ein neues Türchen.</p></header>
+    <div id="doors"></div>
+    <div id="surprise" class="surprise" hidden></div>
+  </section>
+</main>
+
+<nav>
+  <button data-go="start" class="on">🏠<span>Start</span></button>
+  <button data-go="play">🚀<span>Spiel</span></button>
+  <button data-go="doors">🎁<span>Türchen</span></button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
