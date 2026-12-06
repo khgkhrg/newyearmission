@@ -40,7 +40,7 @@
     </div>
 
     <button class="gold" id="boom">🎆 Feuerwerk zünden</button>
-    <button class="ghost" data-go="play">🚀 Mini-Spiel: Vorgarten-Raketen</button>
+    <button class="ghost" data-go="play">🚀 Mini-Spiel: Monis Vorgarten</button>
   </section>
 
   <!-- SPIEL -->
@@ -48,12 +48,18 @@
     <div class="gamewrap">
       <canvas id="game"></canvas>
       <div id="overlay">
-        <h2>🚀 VORGARTEN<br>RAKETEN</h2>
+        <h2>🚀 MONIS<br>VORGARTEN</h2>
         <p>Tippe auf den Bildschirm – Raketen fliegen dorthin und explodieren. Triff die Leute im Vorgarten (10 Punkte) – die flinke Katze 🐈 gibt 50 Punkte!</p>
         <p class="best">Rekord: <b id="best">0</b></p>
         <button class="gold" id="start-game">Los geht's!</button>
       </div>
     </div>
+  </section>
+
+  <!-- EINKAUF -->
+  <section id="tab-shop" class="screen">
+    <header class="slim"><h2>🛍️ Einkaufsliste</h2><p class="small">Für die EINKAUFSTOUR – Haken setzen, wenn es im Wagen ist.</p></header>
+    <div id="shoplists"></div>
   </section>
 
   <!-- TÜRCHEN -->
@@ -67,6 +73,7 @@
 <nav>
   <button data-go="start" class="on">🏠<span>Start</span></button>
   <button data-go="play">🚀<span>Spiel</span></button>
+  <button data-go="shop">🛒<span>Einkauf</span></button>
   <button data-go="doors">🎁<span>Türchen</span></button>
 </nav>
 <script src="script.js"></script>

@@ -54,3 +54,16 @@ nav button.on{opacity:1;color:var(--gold);text-shadow:0 0 12px rgba(245,197,66,.
 .surprise{background:rgba(0,0,0,.45);border:1px dashed var(--gold);border-radius:16px;padding:16px;text-align:center;animation:pop .4s;line-height:1.4}
 @keyframes pop{from{transform:scale(.92);opacity:0}}
 @media(max-height:700px){.days{font-size:4.4rem}h1{font-size:1.6rem}h1 span{font-size:2.2rem}}
+
+.shopcard{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid rgba(245,197,66,.4);border-radius:18px;padding:14px;margin:12px 0;backdrop-filter:blur(8px)}
+.shopcard h3{margin:0 0 6px;color:var(--gold);letter-spacing:.08em;font-size:1.05rem}
+.shopcard ul{list-style:none;padding:0;margin:0}
+.shopcard li{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(255,255,255,.08)}
+.shopcard li input{width:22px;height:22px;accent-color:var(--gold);flex:none}
+.shopcard li span{flex:1;word-break:break-word}
+.shopcard li.done span{text-decoration:line-through;opacity:.45}
+.shopcard .del{background:none;color:var(--gold2);opacity:.55;padding:4px 8px;font-size:1rem}
+.shopcard form{display:flex;gap:8px;margin-top:10px}
+.shopcard form input{flex:1;min-width:0;padding:11px;border-radius:12px;border:1px solid rgba(245,197,66,.4);background:rgba(0,0,0,.35);color:var(--gold2);font-size:1rem;user-select:text;-webkit-user-select:text}
+.shopcard form button{width:46px;border-radius:12px;background:linear-gradient(135deg,#ffe28a,var(--gold) 50%,#d9951b);color:#1a1300;font-weight:800;font-size:1.3rem}
+.shopcard .empty{opacity:.5;font-size:.9rem;padding:6px 2px}
